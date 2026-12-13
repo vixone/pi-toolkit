@@ -1,6 +1,6 @@
 # pi-toolkit
 
-A private Pi package for this checkout. It runs without a mission-stack checkout, `mx`, or a memory server. It is not published to npm.
+A collection of Pi extensions and skills. It runs without a mission-stack checkout, `mx`, or a memory server. It is not published to npm.
 
 ## What's included
 

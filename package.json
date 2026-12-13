@@ -3,7 +3,7 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
-  "description": "Private Pi package for session tools, continuation, guards, status and skills.",
+  "description": "Pi extensions for session tools, continuation, guards, status and skills.",
   "keywords": ["pi-package"],
   "engines": {
     "node": ">=22.19.0"
