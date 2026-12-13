@@ -1,0 +1,38 @@
+{
+  "name": "pi-toolkit",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Private Pi package for session tools, continuation, guards, status and skills.",
+  "keywords": ["pi-package"],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "pi": {
+    "extensions": [
+      "./modules/bar/extensions/pi-bar/index.ts",
+      "./modules/guards/extensions/guards/index.ts",
+      "./modules/harness/extensions/missions.ts",
+      "./modules/harness/extensions/context-budget/index.ts",
+      "./modules/harness/extensions/finder-links/index.ts"
+    ],
+    "skills": ["./modules/harness/skills"]
+  },
+  "scripts": {
+    "test": "tsx --test tests/*.test.ts tests/*.test.mjs modules/*/extensions/*/test.ts modules/sessions/test/*.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.4.0",
+    "@earendil-works/pi-tui": "^1.4.0",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typebox": "^1.4.3",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*",
+    "typebox": "*"
+  }
+}
