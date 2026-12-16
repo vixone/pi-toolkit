@@ -8,6 +8,7 @@ A collection of Pi extensions and skills. It runs without a mission-stack checko
 - `/sessions` and `/sidebar` search and resume recent sessions in the TUI. The separate [pi-sessions CLI](modules/sessions/README.md) can also search sessions from a terminal.
 - `/pibar` controls the status HUD. Context budget warns, compacts, and caps long tool output.
 - [Guards](modules/guards/extensions/guards/README.md) confirm protected Git pushes and mutating Terraform commands. Finder links support local macOS WezTerm sessions with hyperlink support.
+- `/lens <path[:line]>` previews a local file, and `/lens <url>` previews a web page. `/lens pick` lists recent references. In fullscreen Pi, clicking a file link tries a preview first; web links still open normally.
 - Pi discovers the skills in `modules/harness/skills/`.
 
 With the Mission Stack Pi adapter and an existing mx store, `/sessions` includes the mission tab and `/auto mission` can read mission plans. Without the adapter, `/sessions` shows recent sessions. There is no overlay keyboard shortcut.

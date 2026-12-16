@@ -14,7 +14,8 @@
       "./modules/guards/extensions/guards/index.ts",
       "./modules/harness/extensions/missions.ts",
       "./modules/harness/extensions/context-budget/index.ts",
-      "./modules/harness/extensions/finder-links/index.ts"
+      "./modules/harness/extensions/finder-links/index.ts",
+      "./modules/harness/extensions/link-lens/index.ts"
     ],
     "skills": ["./modules/harness/skills"]
   },
